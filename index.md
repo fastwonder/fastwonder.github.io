@@ -13,7 +13,7 @@ One of my primary strengths is being able to step back to see the big picture wh
 
 I'm available for short engagements to provide advice, feedback, and brainstorming around open source strategy, contributor strategy, improving project governance, and similar topics. 
 
-I’m also be available for longer engagements on a per-project basis for developing strategies, working on governance, research, measuring funding impact, and related work. 
+I’m also available for longer engagements to develop strategies, work on governance, do research, measure funding impact, and related work. This can be structured on a per-project basis or as an ongoing retainer.
 
 Please note that I am only be available on a part-time basis and am not looking for full time work.
 
