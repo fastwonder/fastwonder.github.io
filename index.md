@@ -78,4 +78,6 @@ These are just a few of many examples of work that I’ve done in the past. You 
 
 Learn more about my work and expertise by visiting my [LinkedIn](https://www.linkedin.com/in/dawnfoster) page, watching my [conference talks](https://fastwonderblog.com/speaking/), or reading my [blog posts](https://fastwonderblog.com/starting-point/).
 
+As with everything I write, this was written by a human without the use of LLMs or other AI assistance.
+
 ![Fast Wonder Consulting by Dawn Foster Lizard logo](assets/img/consulting-logo.png)
