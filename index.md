@@ -23,10 +23,11 @@ Reach out to Dawn Foster at dawn@fastwonder.com to book.
 
 I have particular expertise and interest in helping companies on the following topics.
 
-* **Open Source Strategy**: Crafting strategies for your OSPO, open source teams, or product teams that help employees focus their open source work in areas with the most impact along with demonstrating the value of your open source efforts to your executive team.
+* **Open Source Strategy**: Crafting strategies for your open source teams, OSPO, or product teams that help employees focus their open source work in areas with the most impact along with demonstrating the value of your open source efforts to your executive team.
 * **Contributor and Community Strategy**: Strategies and techniques for growing your contributor base and improving sustainability for the open source projects driven by your organization and when working upstream.
 * **Governance**: Documenting and improving project governance processes for open source projects along with providing advice when there are governance issues or concerns.
 * **Funding Impact**: Helping organizations better understand the impact of funding provided to open source projects.
+* **Foundations**: Advising companies about donating projects to foundations to determine whether this is the right decision, and if so, providing advice about selecting a foundation and when / how to make the donation.
 * **Research and Data Analysis**: Open to a variety of research and data projects to answer questions you have about open source projects from understanding an existing contributor base to doing audits of your GitHub organizations to understand the status of your repositories.
 
 There are also a few things that I prefer **not** to consult on:
@@ -37,10 +38,10 @@ There are also a few things that I prefer **not** to consult on:
 
 ### Who can benefit from my consulting services
 
-* You don't already have an OSPO: I can help you figure out what you need while also providing advice and help with recruiting the right person to lead your organization's OSPO.
+* Your organization is working within the open source ecosystem and would like some help to improve your open source contributions and projects or to determine the impact of funding open source projects.
+* You don't have an OSPO: I can help you figure out what you need while also providing advice and help with recruiting the right person to lead your organization's OSPO.
 * You have a very small OSPO: I am available if you need someone to help kickstart your efforts, review your strategies / plans, or just provide some expert help for any of the above consulting engagement topics.
 * You have a medium or large OSPO: I can help if you need specialized expertise to resolve an issue or to help your organization develop customized best practices around open source contribution and governance.
-* Your organization is working within the open source ecosystem and would like some help to improve your open source contributions or to determine the impact of funding open source projects.
 
 ### When you would benefit from a consulting engagement:
 
