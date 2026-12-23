@@ -15,13 +15,12 @@
   <body>
     <div class="wrapper">
       <header>
-        <h1><a href="{{ "/" | absolute_url }}">{{ site.title | default: site.github.repository_name }}</a></h1>
+<!--        <h1><a href="{{ "/" | absolute_url }}">{{ site.title | default: site.github.repository_name }}</a></h1> -->
 
         {% if site.logo %}
-          <img src="{{site.logo | relative_url}}" alt="Logo" />
+          <a href="{{ "/" | absolute_url }}"><img src="{{site.logo | relative_url}}" alt="Logo" /></a>
         {% endif %}
 
-        <p>{{ site.description | default: site.github.project_tagline }}</p>
 
 <!--
         {% if site.github.is_project_page %}
@@ -40,15 +39,38 @@
         </ul>
         {% endif %}
 -->
+
+      <p>{{ site.description | default: site.github.project_tagline }}</p>
       <p><a href="https://fastwonderblog.com/starting-point">Learn more by visiting Dawn's Blog</a></p>
+
+      <p><img src="assets/img/dawn_KubeCon_EU_headshot_sq.jpg"></p>
+
       </header>
       <section>
+     
+      <style>
+          .menu{
+              text-align: right;
+              word-spacing: 45px;
+	      font-size: large;
+              font-weight: bold;
+          }
+      </style> 
+      <div class="menu">
+          <a href="{{ "/" | absolute_url }}">Home</a> <a href="services">Services</a> <a href="about">About</a> <a href="contact">Contact</a>
+      </div>
+      <hr>
 
       {{ content }}
+      <hr>
+      <p>Learn more about my work and expertise by visiting my <a href="https://www.linkedin.com/in/dawnfoster">LinkedIn</a> page, watching my <a href="https://fastwonderblog.com/speaking/">conference talks</a>, or reading my <a href="https://fastwonderblog.com/starting-point/">blog posts</a>.</p>
+
+      <p>As with everything I write, this was written by a human without the use of LLMs or other AI assistance.</p>
+
+      <p>© Copyright Dawn Foster</p>
 
       </section>
       <footer>
-        <p>© Copyright Dawn Foster</p>
 <!--        {% if site.github.is_project_page %}
         <p>This project is maintained by <a href="{{ site.github.owner_url }}">{{ site.github.owner_name }}</a></p>
         {% endif %}
